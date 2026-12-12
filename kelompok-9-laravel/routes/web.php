@@ -28,3 +28,6 @@ Route::middleware('auth')->group(function () {
     Route::resource('bahan-pembersih', BahanPembersihController::class)->except(['show']);
     Route::get('/bahan', [BahanPembersihController::class, 'index']);
 });
+Route::get('/api/layanan', function () {
+    return \App\Models\Layanan::all();
+});

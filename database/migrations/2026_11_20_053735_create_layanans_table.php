@@ -6,25 +6,22 @@ use Illuminate\Support\Facades\Schema;
 
 return new class extends Migration
 {
-    /**
-     * Run the migrations.
-     */
     public function up(): void
     {
-        Schema::create('layanans', function (Blueprint $t) {
-    $t->id();
-    $t->string('nama_paket');          // Kiloan, Satuan, Express
-    $t->unsignedInteger('harga');
-    $t->string('estimasi_waktu');
-    $t->timestamps();
-});
+        Schema::create('layanans', function (Blueprint $table) {
+            $table->id();
+            $table->string('nama_layanan', 100);
+            $table->unsignedInteger('tarif');
+            $table->enum('satuan', ['kg', 'pcs', 'm2'])->default('kg');
+            $table->unsignedTinyInteger('estimasi_hari')->default(1);
+            $table->text('deskripsi')->nullable();
+            $table->boolean('is_aktif')->default(true);
+            $table->timestamps();
+        });
     }
 
-    /**
-     * Reverse the migrations.
-     */
     public function down(): void
     {
         Schema::dropIfExists('layanans');
     }
-};
+};  

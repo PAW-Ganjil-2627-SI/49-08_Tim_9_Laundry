@@ -26,5 +26,11 @@ Route::middleware('auth')->group(function () {
     Route::resource('mesin', MesinController::class)->except(['show']);
     Route::resource('pelanggan', PelangganController::class)->except(['show']);
     Route::resource('bahan-pembersih', BahanPembersihController::class)->except(['show']);
+
     Route::get('/bahan', [BahanPembersihController::class, 'index']);
+});
+
+// Endpoint API untuk deployment
+Route::get('/api/layanan', function () {
+    return App\Models\Layanan::all();
 });

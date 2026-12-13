@@ -32,5 +32,5 @@ Route::middleware('auth')->group(function () {
 
 // Endpoint API untuk deployment
 Route::get('/api/layanan', function () {
-    return App\Models\Layanan::all();
+    return \App\Models\Layanan::all();
 });

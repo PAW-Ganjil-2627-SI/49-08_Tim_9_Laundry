@@ -1,0 +1,1 @@
+textarea{font:inherit;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;padding:.5rem .7rem}textarea:focus-visible{outline:2px solid var(--brand);outline-offset:2px}.kartu-form textarea{resize:vertical;width:100%;min-height:80px;margin-top:.25rem}

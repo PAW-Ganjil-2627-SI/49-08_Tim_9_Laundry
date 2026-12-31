@@ -1,6 +1,6 @@
 <?php
 $host = '127.0.0.1';
-$db   = 'Kelompok_9';
+$db   = 'Kelompok9_laravel';
 $user = 'root';
 $pass = '';
 
